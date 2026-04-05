@@ -83,7 +83,7 @@ const router = createRouter({
         {
           path: 'production',
           name: 'Production',
-          component: () => import('@/views/ProductionView.vue'),
+          component: () => import('@/views/production/index.vue'),
           meta: { requiresAuth: true, title: '생산 관리' },
         },
         {
